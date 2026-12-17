@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>НКО Стандарт — Грейс</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#top"><img src="logo.svg" alt="Грейс"></a><nav><a href="#value">Сопровождение</a><a href="#calc">Расчёт</a><a href="#price">Прайс</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">Коммерческое предложение · 2026</p><h1>НКО Стандарт</h1><p class="lead">Бухгалтерское сопровождение для некоммерческих организаций</p><p>Учет, налоги и отчетность с понятным составом услуг. Рассчитайте базовый тариф и отметьте особенности вашей организации.</p><a class="button" href="#calc">Подобрать тариф <span>↗</span></a></div>
+<aside class="hero-card"><small>Центр бухгалтерского обслуживания</small><strong>15 лет</strong><p>опыта работы с НКО по данным предложения</p><hr><b>10 лет</b><p>ежегодного опыта аудиторских проверок</p></aside></div></section>
+<section class="wrap section" id="value"><p class="eyebrow">01 / Сопровождение</p><h2>Что получает организация</h2><div class="cards">
+<article><i>01</i><h3>Учет и налоги</h3><p>Бухгалтерский учет в 1С, расчет налогов и создание платежных поручений на налоги.</p></article>
+<article><i>02</i><h3>Отчетность</h3><p>Сдача ежемесячной, квартальной и годовой отчетности. Для Минюста предоставляем финансовые показатели для заполнения отчета.</p></article>
+<article><i>03</i><h3>Поддержка НКО</h3><p>Консультации по специфике учета НКО и создание кадровых документов.</p></article></div>
+<div class="note"><b>Как работаем</b><p>Удаленно. Документы передаются через Яндекс Диск или удаленный сервер. Банк доступен только для чтения, без права подписывать и отправлять платежи.</p></div>
+<details><summary>Материалы и возможности экономии</summary><p>База 1С без расходов на покупку и сопровождение. При первой покупке электронной отчетности СБИС указана скидка 25%. Доступны аудиторы-партнеры. В предложении также указаны образцы договоров с самозанятыми и физлицами по ГПХ, займа и пожертвований, база знаний с образцами первичных документов и разъяснениями.</p></details></section>
+<section class="calc-bg" id="calc"><div class="wrap section"><p class="eyebrow">02 / Подбор</p><h2>Рассчитайте базовый тариф</h2><p>Выберите режим и число операций. Ориентир — исходящие банковские платежи без зарплаты плюс кассовые чеки.</p>
+<div class="calculator"><div class="fields">
+<label>Налоговый режим<select id="mode"><option value="0">УСН «Доходы»</option><option value="1">УСН «Доходы − расходы»</option><option value="2">ОСНО</option></select></label>
+<label>Операции в месяц<select id="ops"><option value="0">0–10</option><option value="1">11–20</option><option value="2">21–50</option><option value="3">50–100</option><option value="4">Без р/с</option><option value="5">Более 100</option></select></label>
+<fieldset><legend>Особенности для обсуждения</legend>
+<label class="check"><input type="checkbox" value="mix"> Предпринимательская и непредпринимательская деятельность</label>
+<label class="check"><input type="checkbox" value="audit"> Обязательный аудит</label>
+<label class="check"><input type="checkbox" value="grant"> Ведение гранта</label>
+<label class="check"><input type="checkbox" value="staff"> Штат до 3 сотрудников</label>
+</fieldset>
+<button type="button" id="reset">Сбросить выбор</button></div>
+<aside class="result" aria-live="polite"><small>Базовый тариф без зарплаты</small><strong id="amount"></strong><p id="period"></p><hr><b>Что уточнить</b><ul id="notes"></ul><p class="muted">Доплаты и дополнительные услуги согласуются отдельно. Итоговую стоимость этот расчет не фиксирует.</p><button type="button" id="save">Скачать расчет</button></aside></div>
+</div></section>
+<section class="wrap section" id="price"><p class="eyebrow">03 / Условия</p><h2>Дополнительные услуги</h2><p>Выберите категорию, чтобы посмотреть позиции прайса 2026.</p>
+<label class="filter">Категория<select id="category"><option value="all">Все</option><option value="service">Разовые услуги</option><option value="factor">Коэффициенты</option><option value="staff">Кадровый учет</option></select></label>
+<div id="prices"></div>
+<p class="note">В предложении применяются выбранные цены краткого прайса. Дополнительный счет — 1 800 ₽, онлайн-касса — 3 600 ₽ за единицу.</p>
+</section>
+</main><footer><div class="wrap"><b>ООО «Центр Бухгалтерского обслуживания «Грейс»</b><p>ИНН 7802887189 · КПП 780201001 · ОГРН 1207800171787</p><button onclick="window.print()">Печать предложения</button></div></footer>
+</body></html>
+
